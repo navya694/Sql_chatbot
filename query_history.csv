@@ -1,0 +1,185 @@
+i want customers
+show customers
+show customers
+show customers
+show orders
+show 5 products
+show products
+show orders
+show products where unitprice > 20
+show products
+show total orders
+show customers
+show countries
+show orders
+show orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+show customers in country india
+Country
+Germany
+Mexico
+Mexico
+UK
+Sweden
+Germany
+France
+Spain
+France
+Canada
+Show Average orders per customer
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+show High-Value Repeat Customers
+CustomerID,CompanyName,ContactName,ContactTitle,Address,City,Region,PostalCode,Country,Phone,Fax,Image,ImageThumbnail
+ALFKI,Alfreds Futterkiste,Maria Anders,Sales Representative,Obere Str. 57,Berlin,,12209,Germany,030-0074321,030-0076545,,
+ANATR,Ana Trujillo Emparedados y helados,Ana Trujillo,Owner,Avda. de la ConstituciÃ³n 2222,MÃ©xico D.F.,,05021,Mexico,(5) 555-4729,(5) 555-3745,,
+ANTON,Antonio Moreno TaquerÃ­a,Antonio Moreno,Owner,Mataderos  2312,MÃ©xico D.F.,,05023,Mexico,(5) 555-3932,,,
+AROUT,Around the Horn,Thomas Hardy,Sales Representative,120 Hanover Sq.,London,,WA1 1DP,UK,(171) 555-7788,(171) 555-6750,,
+BERGS,Berglunds snabbkÃ¶p,Christina Berglund,Order Administrator,BerguvsvÃ¤gen  8,LuleÃ¥,,S-958 22,Sweden,0921-12 34 65,0921-12 34 67,,
+BLAUS,Blauer See Delikatessen,Hanna Moos,Sales Representative,Forsterstr. 57,Mannheim,,68306,Germany,0621-08460,0621-08924,,
+BLONP,Blondel pÃ¨re et fils,FrÃ©dÃ©rique Citeaux,Marketing Manager,"24, place KlÃ©ber",Strasbourg,,67000,France,88.60.15.31,88.60.15.32,,
+BOLID,BÃ³lido Comidas preparadas,MartÃ­n Sommer,Owner,"C/ Araquil, 67",Madrid,,28023,Spain,(91) 555 22 82,(91) 555 91 99,,
+BONAP,Bon app',Laurence Lebihan,Owner,"12, rue des Bouchers",Marseille,,13008,France,91.24.45.40,91.24.45.41,,
+BOTTM,Bottom-Dollar Markets,Elizabeth Lincoln,Accounting Manager,23 Tsawassen Blvd.,Tsawassen,BC,T2F 8M4,Canada,(604) 555-4729,(604) 555-3745,,
+Average orders per customer
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+customers in germany
+CustomerID,CompanyName,ContactName,ContactTitle,Address,City,Region,PostalCode,Country,Phone,Fax,Image,ImageThumbnail
+ALFKI,Alfreds Futterkiste,Maria Anders,Sales Representative,Obere Str. 57,Berlin,,12209,Germany,030-0074321,030-0076545,,
+BLAUS,Blauer See Delikatessen,Hanna Moos,Sales Representative,Forsterstr. 57,Mannheim,,68306,Germany,0621-08460,0621-08924,,
+DRACD,Drachenblut Delikatessen,Sven Ottlieb,Order Administrator,Walserweg 21,Aachen,,52066,Germany,0241-039123,0241-059428,,
+FRANK,Frankenversand,Peter Franken,Marketing Manager,Berliner Platz 43,MÃ¼nchen,,80805,Germany,089-0877310,089-0877451,,
+KOENE,KÃ¶niglich Essen,Philip Cramer,Sales Associate,Maubelstr. 90,Brandenburg,,14776,Germany,0555-09876,,,
+LEHMS,Lehmanns Marktstand,Renate Messner,Sales Representative,Magazinweg 7,Frankfurt a.M. ,,60528,Germany,069-0245984,069-0245874,,
+MORGK,Morgenstern Gesundkost,Alexander Feuer,Marketing Assistant,Heerstr. 22,Leipzig,,04179,Germany,0342-023176,,,
+OTTIK,Ottilies KÃ¤seladen,Henriette Pfalzheim,Owner,Mehrheimerstr. 369,KÃ¶ln,,50739,Germany,0221-0644327,0221-0765721,,
+QUICK,QUICK-Stop,Horst Kloss,Accounting Manager,TaucherstraÃŸe 10,Cunewalde,,01307,Germany,0372-035188,,,
+TOMSP,Toms SpezialitÃ¤ten,Karin Josephs,Marketing Manager,Luisenstr. 48,MÃ¼nster,,44087,Germany,0251-031259,0251-035695,,
+customerid companyname customers
+CustomerID,CompanyName
+ALFKI,Alfreds Futterkiste
+ANATR,Ana Trujillo Emparedados y helados
+ANTON,Antonio Moreno TaquerÃ­a
+AROUT,Around the Horn
+BERGS,Berglunds snabbkÃ¶p
+BLAUS,Blauer See Delikatessen
+BLONP,Blondel pÃ¨re et fils
+BOLID,BÃ³lido Comidas preparadas
+BONAP,Bon app'
+BOTTM,Bottom-Dollar Markets
+average of orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+average orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+maximum of orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+
+Table not found
+Table not found
+maximum of orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+
+Table not found
+Table not found
+avg of orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+max of orders
+OrderID,CustomerID,EmployeeID,OrderDate,RequiredDate,ShippedDate,ShipVia,Freight,ShipName,ShipAddress,ShipCity,ShipRegion,ShipPostalCode,ShipCountry
+10248,VINET,5,1994-08-04,01-09-1994,16-08-1994,3,32.38,Vins et alcools Chevalier,59 rue de l'Abbaye,Reims,,51100,France
+10249,TOMSP,6,1994-08-05,16-09-1994,10-08-1994,1,11.61,Toms Spezialitäten,Luisenstr. 48,Münster,,44087,Germany
+10250,HANAR,4,1994-08-08,05-09-1994,12-08-1994,2,65.83,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10251,VICTE,3,1994-08-08,05-09-1994,15-08-1994,1,41.34,Victuailles en stock,"2, rue du Commerce",Lyon,,69004,France
+10252,SUPRD,4,1994-08-09,06-09-1994,11-08-1994,2,51.3,Suprêmes délices,"Boulevard Tirou, 255",Charleroi,,B-6000,Belgium
+10253,HANAR,3,1994-08-10,24-08-1994,16-08-1994,2,58.17,Hanari Carnes,"Rua do Paço, 67",Rio de Janeiro,RJ,05454-876,Brazil
+10254,CHOPS,5,1994-08-11,08-09-1994,23-08-1994,2,22.98,Chop-suey Chinese,Hauptstr. 31,Bern,,3012,Switzerland
+10255,RICSU,9,1994-08-12,09-09-1994,15-08-1994,3,148.33,Richter Supermarkt,Starenweg 5,Genève,,1204,Switzerland
+10256,WELLI,3,1994-08-15,12-09-1994,17-08-1994,2,13.97,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil
+10257,HILAA,4,1994-08-16,13-09-1994,22-08-1994,3,81.91,HILARIÓN-Abastos,Carrera 22 con Ave. Carlos Soublette #8-35,San Cristóbal,Táchira,5022,Venezuela
+
+Table not found
+Table not found
+avg unitprice products
+Average_Value
+28.866363636363637
+average orders per customer
+AverageOrdersPerCustomer
+9.3258

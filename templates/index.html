@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SQL Analytics Dashboard</title>
+</head>
+
+<body>
+
+    <h1>📊 SQL Analytics Dashboard</h1>
+
+    <form method="POST">
+        <input
+            type="text"
+            name="query"
+            placeholder="Enter query"
+            style="width:400px; padding:10px;"
+        >
+
+        <button type="submit">
+            Analyze
+        </button>
+    </form>
+
+    <br>
+
+    {% if sql %}
+    <h2>Generated SQL</h2>
+    <pre>{{ sql }}</pre>
+    {% endif %}
+
+    {% if result %}
+
+    <h2>Results</h2>
+
+    {% if result is string %}
+
+        <p style="color:red; font-weight:bold;">
+            {{ result }}
+        </p>
+
+    {% else %}
+
+        <table border="1" cellpadding="8" cellspacing="0">
+
+            <tr>
+                {% for col in columns %}
+                <th>{{ col }}</th>
+                {% endfor %}
+            </tr>
+
+            {% for row in result %}
+            <tr>
+                {% for cell in row %}
+                <td>{{ cell }}</td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+
+        </table>
+
+    {% endif %}
+
+    {% endif %}
+
+</body>
+
+</html>
